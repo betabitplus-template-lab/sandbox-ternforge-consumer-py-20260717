@@ -1,0 +1,5 @@
+{
+  "extends": ["github>betabitplus-template-lab/sandbox-ternforge-infra-updates-20260717#v0.1.0"],
+  "enabledManagers": ["copier", "github-actions", "pep621", "pre-commit", "git-submodules"]
+}
+
